@@ -109,7 +109,7 @@ A machine can have many production and downtime records, and a production record
 
 ## Pipeline Layers
 
-![Pipeline dependency graph](pipeline.png)
+![Pipeline dependency graph.png]
 
 ### 🥉 Bronze: raw ingestion
 Code: `Bronze_manufacturing_sdp.py`
@@ -191,7 +191,7 @@ Duplicate keys: every occurrence of a duplicated key is rejected.
 
 ## Orchestration
 
-![Workflow](workflow.png)
+![Workflow.png]
 
 A Databricks Workflow named `manufacturing_analytics_workflow` runs:
 
@@ -199,7 +199,7 @@ A Databricks Workflow named `manufacturing_analytics_workflow` runs:
 2. **Validation task:** checks row counts across all tables, only if the pipeline succeeds
 3. **Confirmation:** confirms successful execution
 
-![Pipeline run](pipeline_run.png)
+![Pipeline run.png]
 
 ## Dashboard
 
@@ -208,7 +208,7 @@ A three-page Databricks AI/BI dashboard built on the Gold tables.
 ### Page 1: Production Overview
 KPIs: total units produced, total ideal units, output vs ideal %, total production runs. Charts: daily trend, production by factory, product and product category.
 
-![Production Overview](Production%20overview.png)
+![Production Overview](Production%20Overview.png)
 
 ### Page 2: Machine Performance
 KPIs: total machines, units produced, run minutes, downtime minutes. Charts: machine-wise output, performance %, production line performance, machine-wise downtime.
@@ -218,7 +218,7 @@ KPIs: total machines, units produced, run minutes, downtime minutes. Charts: mac
 ### Page 3: Quality and Downtime Analysis
 KPIs: inspected, defective and good units, defect rate %. Charts: defects by product, defect type distribution, downtime by reason, machine-wise downtime.
 
-![Quality and Downtime Analysis](Quality%20%26%20Downtime%20Analysis.png)
+![Quality and Downtime Analysis.png]
 
 **Filters:** production date, factory, product category, machine, production line, defect type and downtime reason, applied only to datasets that contain the field.
 
