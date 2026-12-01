@@ -199,7 +199,7 @@ A Databricks Workflow named `manufacturing_analytics_workflow` runs:
 2. **Validation task:** checks row counts across all tables, only if the pipeline succeeds
 3. **Confirmation:** confirms successful execution
 
-![Pipeline run](Pipeline run.png)
+![Pipeline run](Pipeline%20run.png)
 
 ## Dashboard
 
