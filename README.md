@@ -217,8 +217,7 @@ KPIs: total machines, units produced, run minutes, downtime minutes. Charts: mac
 
 ### Page 3: Quality and Downtime Analysis
 KPIs: inspected, defective and good units, defect rate %. Charts: defects by product, defect type distribution, downtime by reason, machine-wise downtime.
-
-![Quality and Downtime Analysis](Quality and%20Downtime Analysis.png)
+![Quality and Downtime Analysis](Quality%20and%20Downtime%20Analysis.png)
 
 **Filters:** production date, factory, product category, machine, production line, defect type and downtime reason, applied only to datasets that contain the field.
 
