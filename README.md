@@ -109,7 +109,7 @@ A machine can have many production and downtime records, and a production record
 
 ## Pipeline Layers
 
-![Pipeline dependency graph](Pipeline dependency graph.png)
+[Pipeline dependency graph](Pipeline%20dependency%20graph.png)
 
 ### 🥉 Bronze: raw ingestion
 Code: `Bronze_manufacturing_sdp.py`
